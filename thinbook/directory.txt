@@ -1,0 +1,15 @@
+thinbook/
+├── index.php
+├── script.js
+├── config/
+│   └── database.php
+├── api/
+│   ├── books.php
+│   ├── cart.php
+│   ├── orders.php
+│   ├── wishlist.php
+│   ├── donations.php
+│   ├── assignments.php
+│   └── admin.php
+├── auth.php
+└── database.sql
